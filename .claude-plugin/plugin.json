@@ -1,0 +1,10 @@
+{
+  "name": "mrupd",
+  "description": "Ship sequence for the current branch or PR: Merge, README update, push, deploy, with blocking gates.",
+  "version": "1.0.0",
+  "author": { "name": "twodxme", "url": "https://github.com/twodxme" },
+  "homepage": "https://github.com/twodxme/mrupd-skill",
+  "repository": "https://github.com/twodxme/mrupd-skill",
+  "license": "MIT",
+  "keywords": ["ship", "merge", "deploy", "readme", "pull-request"]
+}

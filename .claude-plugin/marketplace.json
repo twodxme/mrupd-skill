@@ -1,0 +1,16 @@
+{
+  "name": "mrupd-skill",
+  "description": "One Claude Code plugin: mrupd, a ship sequence that merges, updates the README, pushes and deploys the current branch or PR.",
+  "owner": {
+    "name": "twodxme",
+    "url": "https://github.com/twodxme"
+  },
+  "plugins": [
+    {
+      "name": "mrupd",
+      "source": "./",
+      "description": "Ship sequence for the current branch or PR: Merge, README update, push, deploy, with blocking gates.",
+      "version": "1.0.0"
+    }
+  ]
+}
